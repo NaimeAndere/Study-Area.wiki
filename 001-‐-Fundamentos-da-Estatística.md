@@ -1,7 +1,5 @@
 # Exemplos de Aplicações de Métricas Estatísticas no Ramo Automotivo:
 
-Aqui estão alguns exemplos de como as métricas estatísticas que você mencionou podem ser utilizadas no ramo automotivo:
-
 **1. Tabela de Frequências:**
 
 - **Contagem de defeitos por tipo:** Categorizar e contar os tipos de defeitos encontrados em veículos durante a inspeção de qualidade.
