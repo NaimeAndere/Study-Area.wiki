@@ -1,4 +1,4 @@
-## Exemplos de Aplicações de Métricas Estatísticas no Ramo Automotivo:
+# Exemplos de Aplicações de Métricas Estatísticas no Ramo Automotivo:
 
 Aqui estão alguns exemplos de como as métricas estatísticas que você mencionou podem ser utilizadas no ramo automotivo:
 
@@ -180,7 +180,7 @@ Coletamos dados sobre a pressão arterial de pacientes que tomam o no
 - Nunca "provamos" H1. Apenas encontramos evidências suficientes (ou não) para rejeitar H0.
 - A escolha de H0 e H1 depende da pergunta de pesquisa e do objetivo do estudo.
 
-## Média ##
+# Média 
 
 Na estatística, a média é uma medida de tendência central que indica o valor central de um conjunto de números. Ela é calculada somando todos os valores numéricos do conjunto de dados e depois dividindo essa soma pelo número total de valores. A média é frequentemente referida como a "média aritmética" e é uma das medidas estatísticas mais comumente usadas para resumir dados.
 
