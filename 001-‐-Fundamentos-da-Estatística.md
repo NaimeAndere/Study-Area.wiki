@@ -77,7 +77,6 @@
 
 - **Comparar a média de salários de homens e mulheres em uma fábrica:** Analisar se existe diferença significativa entre os salários médios de homens e mulheres em uma fábrica, considerando amostras independentes.
 
-
 # Testes de Hipóteses
 
 ## Exemplos Práticos de Testes de Hipóteses:
@@ -118,16 +117,16 @@ Tanto o Teste Z quanto o Teste T são testes de hipóteses paramétr
 **Teste Z:**
 
 - **Condições:** O teste Z é utilizado quando:
-    - O **desvio padrão populacional (σ)** é **conhecido**.
-    - O **tamanho da amostra (n)** é **grande** (geralmente considerado como n > 30).
+  - O **desvio padrão populacional (σ)** é **conhecido**.
+  - O **tamanho da amostra (n)** é **grande** (geralmente considerado como n > 30).
 - **Vantagem:** Mais preciso quando o desvio padrão populacional é conhecido.
 
 **Teste T:**
 
 - **Condições:** O teste T é utilizado quando:
-    - O **desvio padrão populacional (σ)** é **desconhecido**.
-    - O **desvio padrão amostral (s)** é usado como uma estimativa do desvio padrão populacional.
-    - O tamanho da amostra (n) pode ser **pequeno ou grande**.
+  - O **desvio padrão populacional (σ)** é **desconhecido**.
+  - O **desvio padrão amostral (s)** é usado como uma estimativa do desvio padrão populacional.
+  - O tamanho da amostra (n) pode ser **pequeno ou grande**.
 - **Vantagem:** Mais robusto e confiável quando o desvio padrão populacional é desconhecido, especialmente com amostras pequenas.
 
 **Em resumo:**
@@ -178,7 +177,7 @@ Coletamos dados sobre a pressão arterial de pacientes que tomam o no
 - Nunca "provamos" H1. Apenas encontramos evidências suficientes (ou não) para rejeitar H0.
 - A escolha de H0 e H1 depende da pergunta de pesquisa e do objetivo do estudo.
 
-# Média 
+# Média
 
 Na estatística, a média é uma medida de tendência central que indica o valor central de um conjunto de números. Ela é calculada somando todos os valores numéricos do conjunto de dados e depois dividindo essa soma pelo número total de valores. A média é frequentemente referida como a "média aritmética" e é uma das medidas estatísticas mais comumente usadas para resumir dados.
 
@@ -196,8 +195,8 @@ Para encontrar a mediana:
 
 1. **Organize os dados** em ordem crescente ou decrescente.
 2. **Localize o valor do meio**:
-    - Se o número de observações no conjunto de dados for **ímpar**, a mediana será o valor que ocupa a posição central.
-    - Se o número de observações for **par**, a mediana será a média dos dois valores centrais.
+   - Se o número de observações no conjunto de dados for **ímpar**, a mediana será o valor que ocupa a posição central.
+   - Se o número de observações for **par**, a mediana será a média dos dois valores centrais.
 
 ### Exemplos
 
@@ -212,7 +211,7 @@ Se temos os valores 3, 5, 7, 10:
 
 - Ordenados: 3, 5, 7, 10
 - Os dois números do meio são 5 e 7, então a mediana é a média desses dois números: 
-(5 + 7) / 2 = 6.
+  (5 + 7) / 2 = 6.
 
 A mediana é particularmente útil em situações onde a distribuição dos dados é fortemente inclinada para um lado, já que, nesses casos, a média pode ser puxada para o lado dos valores extremos e não representar adequadamente o "centro" dos dados.
 
