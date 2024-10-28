@@ -1,4 +1,4 @@
-# Exemplos de Aplicações de Métricas Estatísticas no Ramo Automotivo:
+# Exemplos de Aplicações de Métricas Estatísticas:
 
 **1. Tabela de Frequências:**
 
