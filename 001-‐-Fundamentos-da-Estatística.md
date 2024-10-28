@@ -187,3 +187,31 @@ Por exemplo, se temos um conjunto de números: 3, 5, 7, 10, 15, a média seria c
 ![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/ed5c9723-2c6b-4e68-9eef-26f3e75b8625/ba870685-77c4-4b29-bdca-e8037ed7dc9b/Untitled.png)
 
 A média é útil para fornecer uma visão geral do valor típico em um conjunto de dados. No entanto, é importante notar que a média pode ser afetada por valores extremamente altos ou baixos (outliers) no conjunto de dados. Nessas situações, outras medidas de tendência central, como a mediana ou a moda, podem fornecer uma melhor representação do valor central.
+
+Na estatística, a mediana é uma medida de tendência central que indica o valor do meio de um conjunto de números quando esses números são ordenados em ordem crescente ou decrescente. A mediana divide o conjunto de dados em duas metades iguais. Diferentemente da média, a mediana não é afetada por valores extremamente altos ou baixos (outliers), o que a torna uma medida útil de tendência central, especialmente em distribuições assimétricas.
+
+# Mediana
+
+Para encontrar a mediana:
+
+1. **Organize os dados** em ordem crescente ou decrescente.
+2. **Localize o valor do meio**:
+    - Se o número de observações no conjunto de dados for **ímpar**, a mediana será o valor que ocupa a posição central.
+    - Se o número de observações for **par**, a mediana será a média dos dois valores centrais.
+
+### Exemplos
+
+**Conjunto Ímpar de Dados:**
+Se temos os valores 3, 5, 9, então:
+
+- Ordenados: 3, 5, 9
+- A mediana é 5, pois é o número que está no meio.
+
+**Conjunto Par de Dados:**
+Se temos os valores 3, 5, 7, 10:
+
+- Ordenados: 3, 5, 7, 10
+- Os dois números do meio são 5 e 7, então a mediana é a média desses dois números: 
+(5 + 7) / 2 = 6.
+
+A mediana é particularmente útil em situações onde a distribuição dos dados é fortemente inclinada para um lado, já que, nesses casos, a média pode ser puxada para o lado dos valores extremos e não representar adequadamente o "centro" dos dados.
