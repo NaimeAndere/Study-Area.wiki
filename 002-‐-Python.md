@@ -1,6 +1,6 @@
 Python é uma linguagem de programação de alto nível, conhecida por sua simplicidade, legibilidade e versatilidade. Criada por Guido van Rossum e lançada em 1991, ela se destaca por sua sintaxe clara, que facilita o aprendizado para iniciantes e torna o desenvolvimento mais eficiente para programadores experientes. Python é amplamente utilizada em diversas áreas, como desenvolvimento web, automação, ciência de dados, inteligência artificial, machine learning, análise de dados, e muito mais. Sua vasta biblioteca padrão e uma comunidade ativa contribuem para sua popularidade e expansão contínua no mercado de tecnologia.
 
-# Bancos de Dados
+### Bancos de Dados
 
 No contexto de Python, você pode interagir com bancos de dados usando bibliotecas como `sqlite3` (para SQLite), `psycopg2` (para PostgreSQL), `PyMySQL` (para MySQL), ou ORM (Object-Relational Mapping) como SQLAlchemy, que abstrai as operações do banco de dados em chamadas de função Python, permitindo que você trabalhe com diferentes bancos de dados de maneira mais uniforme e pythonica.
 
