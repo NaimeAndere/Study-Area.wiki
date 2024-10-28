@@ -9,6 +9,6 @@ Number and Whatsapp: [+55 12 98801-9622](https://wa.me/5512988019622?text=Ol%C3%
 
 email: [naime.andere@gmail.com](mailto:naime.andere@gmail.com)
 
-[[Naime Assaf Andere](https://www.linkedin.com/in/naimeandere/)](https://www.linkedin.com/in/naimeandere/)
+LinkedIn: [Naime Andere](https://www.linkedin.com/in/naimeandere/)
 
 Enjoy. 
