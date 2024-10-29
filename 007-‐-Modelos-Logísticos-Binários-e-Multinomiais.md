@@ -119,3 +119,90 @@ Isso significa que o time tem 3 vezes mais chances de ganhar do que de perder.
 ### Relação com a Probabilidade
 
 Enquanto a probabilidade é expressa como uma fração ou porcentagem do total de possíveis resultados, a chance compara a probabilidade de um evento ocorrer com a probabilidade de ele não ocorrer. É uma medida comum em áreas como apostas, onde é importante entender a relação entre o sucesso e o fracasso de eventos.
+
+# Logito
+
+**Logit** é uma função que mapeia probabilidades (que variam entre 0 e 1) para todo o conjunto dos números reais. A função logit é definida como:
+
+![image.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/ed5c9723-2c6b-4e68-9eef-26f3e75b8625/26dc06d0-bc02-4401-ad66-ec02ae49c11d/image.png)
+
+onde ***p*** é a probabilidade.
+
+Se você tem  ***z*** = 1, isso geralmente está relacionado ao valor da variável z antes da aplicação da função logit. Mas, no contexto mais comum:
+
+- **Logit com  z = 1** poderia significar que o valor de  ***z***  foi obtido por meio da função logit aplicada a uma probabilidade específica.
+- Para encontrar a probabilidade  ***p***  correspondente a ***z*** = 1, você aplicaria a função inversa do logit, chamada **sigmóide**:
+
+![image.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/ed5c9723-2c6b-4e68-9eef-26f3e75b8625/65cb3eda-0895-4ab4-9848-38a474945a21/image.png)
+
+Substituindo **z** = 1 :
+
+![image.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/ed5c9723-2c6b-4e68-9eef-26f3e75b8625/85aff7d5-33ae-4451-8ef7-92ecb5ccf82d/image.png)
+
+Então, se z = 1, isso significa que a probabilidade **p** correspondente é aproximadamente 0,731 (ou 73,1%).
+
+Se o seu contexto for diferente ou específico, por favor, me forneça mais detalhes para que eu possa ajustar a explicação.
+
+# Regressão Logística binária
+
+### Sobre o modelo de regressão logística binária, podemos afirmar que
+
+Vamos analisar cada uma das afirmações sobre o modelo de regressão logística binária:
+
+**Afirmação 1:**
+
+*Neste tipo de modelo, a variável dependente será sempre quantitativa.*
+
+- Esta afirmação está incorreta. Em uma regressão logística binária, a variável dependente é qualitativa (categórica) e dicotômica, ou seja, assume dois valores possíveis, geralmente codificados como 0 e 1, representando dois estados (por exemplo, sucesso/falha, sim/não).
+
+**Afirmação 2:**
+
+*Trata-se de uma técnica supervisionada de machine learning para explicar ou predizer a probabilidade de ocorrência de determinado evento dicotômico em função de uma ou mais variáveis explicativas.*
+
+- Esta afirmação está correta. A regressão logística binária é uma técnica de machine learning supervisionada usada para modelar a probabilidade de ocorrência de um evento dicotômico (com duas categorias), dado um conjunto de variáveis explicativas (que podem ser quantitativas ou qualitativas).
+
+**Afirmação 3:**
+
+*As variáveis X poderão ser somente qualitativas.*
+
+- Esta afirmação está incorreta. As variáveis explicativas (X) em um modelo de regressão logística podem ser tanto quantitativas quanto qualitativas. O modelo pode incluir variáveis contínuas, categóricas ou uma combinação de ambas.
+
+**Afirmação 4:**
+
+*Não faz sentido estimar um modelo supervisionado de machine learning quando a variável dependente for qualitativa dicotômica.*
+
+- Esta afirmação está incorreta. Na verdade, a regressão logística binária é precisamente um exemplo de modelo supervisionado de machine learning utilizado quando a variável dependente é qualitativa dicotômica. O modelo é estimado para prever a probabilidade de uma das categorias ocorrer.
+
+**Conclusão:** A única afirmação correta é a **Afirmação 2**: *Trata-se de uma técnica supervisionada de machine learning para explicar ou predizer a probabilidade de ocorrência de determinado evento dicotômico em função de uma ou mais variáveis explicativas.*
+
+# Cálculo de probabilidade
+
+Para calcular a probabilidade de conclusão da prova, precisamos primeiro calcular o valor do logito (Z) e, em seguida, transformar esse valor em probabilidade usando a função logística.
+
+1. **Calcular o logito (Z):**
+
+Z=a+b1×sexo+b2×idade
+
+Substituindo os valores:
+
+Z=0,34+0,14×1+(−0,047)×37
+
+Z=0,34+0,14−1,739
+
+Z=−1,259
+
+1. **Transformar o logito em probabilidade (P) usando a função logística:**
+
+P=1+e−Z1
+
+Substituindo o valor de ZZZ:
+
+P=1+e1,2591
+
+P≈1+3,5231≈4,5231
+
+P≈0,221
+
+**Resultado**: A probabilidade de uma pessoa do sexo feminino e com 37 anos de idade concluir a prova é de aproximadamente **22,1%**.
+
+Você pode copiar e colar diretamente essas fórmulas no Notion.
