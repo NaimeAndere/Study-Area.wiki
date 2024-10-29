@@ -77,7 +77,7 @@ Aqui, o autovalor \(\lambda_1 = 2.8\) indica que o primeiro componente principal
 
 Em resumo, autovalores e autovetores são fundamentais para entender e manipular a variabilidade dos dados em métodos como PCA. Eles permitem transformar dados complexos em representações mais simples e informativas, facilitando a análise e interpretação.
 
-#Teste de Esfericidade de Bartlett
+# Teste de Esfericidade de Bartlett
 
 O Teste de Esfericidade de Bartlett é um teste estatístico usado para avaliar se uma matriz de covariância é uma matriz identidade. Em outras palavras, ele testa se as variáveis de uma matriz de covariância são independentes umas das outras.
 
@@ -131,7 +131,7 @@ O valor p para este teste seria calculado usando a distribuição qui-quadrado c
 
 O Teste de Esfericidade de Bartlett é uma ferramenta útil para avaliar a independência das variáveis em uma matriz de covariância. Ele pode ser usado para determinar se os dados são adequados para técnicas como análise fatorial e análise de componentes principais. No entanto, é importante considerar as limitações do teste e interpretar os resultados com cautela.
 
-#Autovalores (EigenValues ) e Autovetores
+# Autovalores (EigenValues ) e Autovetores
 
 Os autovalores e os autovetores desempenham papéis cruciais em várias áreas da análise de dados, incluindo a Análise de Componentes Principais (PCA) e a Análise Fatorial. Eles são fundamentais para entender a estrutura e a variabilidade dos dados.
 
@@ -162,7 +162,7 @@ Os autovalores e os autovetores desempenham papéis cruciais em várias áreas d
     - Os dados originais podem ser projetados nos autovetores para obter os componentes principais. Esta transformação ajuda a reduzir a dimensionalidade dos dados, mantendo a maior parte da variância.
     - Os valores das novas variáveis (componentes principais) são calculados como produtos das variáveis originais e os autovetores.
 
-#Critério de Kaiser
+# Critério de Kaiser
 
 O Critério de Kaiser, também conhecido como Critério da Raiz Latente, é uma técnica usada em Análise de Componentes Principais (ACP) e Análise Fatorial para determinar o número apropriado de componentes ou fatores a serem retidos na análise. Esse critério é baseado nos valores próprios (eigenvalues) das matrizes de covariância ou correlação.
 
@@ -202,7 +202,7 @@ Embora o Critério de Kaiser seja amplamente utilizado, ele não é isento de cr
 
 O Critério de Kaiser é uma abordagem prática e intuitiva para a seleção de componentes ou fatores em análises multivariadas, mas deve ser utilizado em conjunto com outras técnicas (como a inspeção da Scree Plot ou a análise da variância explicada cumulativa) para garantir uma decisão mais robusta e informada.
 
-#Scores fatoriais 
+# Scores fatoriais 
 Scores fatoriais são uma técnica utilizada em análise fatorial, que é um método estatístico usado para identificar relações entre variáveis observadas e fatores latentes subjacentes. O objetivo principal da análise fatorial é reduzir a dimensionalidade dos dados, agrupando variáveis correlacionadas em fatores subjacentes que explicam a estrutura dos dados.
 
 ### O que são Scores Fatoriais?
@@ -236,7 +236,7 @@ Imagine que você realizou uma análise fatorial em um conjunto de dados de pesq
 
 Os scores fatoriais são uma ferramenta poderosa para entender a estrutura subjacente dos dados e são amplamente utilizados em várias disciplinas, como psicologia, marketing, ciências sociais e finanças. A interpretação correta dos scores fatoriais pode fornecer insights valiosos sobre as relações latentes entre variáveis observadas.
 
-#Hipóteses nula (H0) e Hipótese alternativa (H1)
+# Hipóteses nula (H0) e Hipótese alternativa (H1)
 
 Na estatística, quando se realiza um teste de hipótese, formulam-se duas hipóteses:
 
@@ -271,7 +271,7 @@ Após coletar os dados e realizar o teste, você encontra um p-valor de 0,03.
 
 Rejeitar H0 não prova que H1 é verdadeira com certeza absoluta, mas indica que, com o nível de confiança estabelecido (1 - α), há evidências suficientes para apoiar a hipótese alternativa.
 
-#Carga Fatorial
+# Carga Fatorial
 
 Na estatística, carga fatorial refere-se a uma técnica de análise multivariada que busca identificar padrões ou estruturas subjacentes em um conjunto de variáveis observadas. Essa técnica é especialmente útil quando há um grande número de variáveis intercorrelacionadas e deseja-se reduzir a dimensionalidade dos dados, mantendo o máximo de informação possível.
 
