@@ -47,3 +47,38 @@ Técnicas supervisionadas, como regressão (linear, logística) e máquinas de v
 Na prática, esses conceitos são aplicados em uma ampla gama de campos, como no desenvolvimento de sistemas de recomendação (aprendizado supervisionado e não supervisionado), na previsão de tendências de mercado (análise longitudinal), na segmentação de clientes (clustering) e na avaliação de risco de crédito (regressão, classificação).
 
 Para se preparar bem, pratique com datasets reais disponíveis em plataformas como Kaggle, UCI Machine Learning Repository, entre outras. Tente aplicar diferentes técnicas de ML aos dados, experimentando com variáveis de diferentes escalas e tipos, e veja como isso afeta o desempenho do seu modelo. Isso não apenas solidificará seu entendimento teórico, mas também aprimorará suas habilidades práticas em Python e ML.
+
+# Fórmulas basicas para Ciência de Dados
+
+<html>
+<body>
+<!--StartFragment-->
+Modelo | Função em Python | Uso da formula
+-- | -- | --
+OLS | sm.OLS.from_formula() | import statsmodels.formula.api as smf
+model = smf.ols(formula="y ~ x1 + x2", data=df) |   |  
+result = model.fit() |   |  
+Logit | sm.logit.from_formula() | import statsmodels.formula.api as smf
+model = smf.logit(formula="y ~ x1 + x2", data=df) |   |  
+result = model.fit() |   |  
+MLogit | MNLogit() → sm.discrete.discrete_model | from statsmodels.discrete.discrete_model import MNLogit
+model = MNLogit(endog, exog) |   |  
+result = model.fit() |   |  
+Poisson | smf.glm(..., family=sm.families.Poisson()) | import statsmodels.formula.api as smf
+model = smf.glm(formula="y ~ x1 + x2", data=df, family=sm.families.Poisson()) |   |  
+result = model.fit() |   |  
+Binomial Negativo | smf.glm(..., family=sm.families.NegativeBinomial(alpha=θ)) | import statsmodels.formula.api as smf
+model = smf.glm(formula="y ~ x1 + x2", data=df, family=sm.families.NegativeBinomial()) |   |  
+result = model.fit() |   |  
+ZIP (Zero Inflated Poisson) | sm.ZeroInflatedPoisson() | from statsmodels.discrete.count_model import ZeroInflatedPoisson
+model = ZeroInflatedPoisson(endog, exog) |   |  
+result = model.fit() |   |  
+ZINB (Zero Inflated Negative Binomial) | sm.ZeroInflatedNegativeBinomialP() | from statsmodels.discrete.count_model import ZeroInflatedNegativeBinomialP
+model = ZeroInflatedNegativeBinomialP(endog, exog) |   |  
+result = model.fit() |   |  
+
+
+<p>Se você tiver dúvidas sobre qual modelo se aplica ao seu conjunto de dados específico, ou precisar de mais detalhes sobre a implementação, sinta-se à vontade para perguntar!</p>
+<!-- notionvc: 083498f3-007f-400a-9d0b-14e85afee27b --><!--EndFragment-->
+</body>
+</html>
