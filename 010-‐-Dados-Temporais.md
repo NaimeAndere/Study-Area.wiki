@@ -123,3 +123,146 @@ A escolha do modelo depende do comportamento dos dados:
 - **Séries com variáveis explicativas**: Modelos de aprendizado de máquina como XGBoost e LightGBM.
 
 Cada modelo tem suas vantagens dependendo do objetivo da análise e da natureza da série temporal.
+
+Aqui estão exemplos de como implementar os principais modelos de séries temporais em Python usando bibliotecas populares:
+
+### 1. Modelos Estatísticos Clássicos (AR, MA, ARMA, ARIMA, SARIMA)
+
+Esses modelos podem ser implementados usando a biblioteca `statsmodels`.
+
+#### AR (Auto-Regressive)
+```python
+from statsmodels.tsa.ar_model import AutoReg
+
+model = AutoReg(series, lags=1)
+model_fit = model.fit()
+predictions = model_fit.predict(start=len(series), end=len(series)+10)
+```
+
+#### MA (Moving Average)
+```python
+from statsmodels.tsa.arima.model import ARIMA
+
+model = ARIMA(series, order=(0, 0, 1))  # (AR, I, MA)
+model_fit = model.fit()
+predictions = model_fit.predict(start=len(series), end=len(series)+10)
+```
+
+#### ARMA (AutoRegressive Moving Average)
+```python
+from statsmodels.tsa.arima.model import ARIMA
+
+model = ARIMA(series, order=(1, 0, 1))  # (AR, I, MA)
+model_fit = model.fit()
+predictions = model_fit.predict(start=len(series), end=len(series)+10)
+```
+
+#### ARIMA (AutoRegressive Integrated Moving Average)
+```python
+from statsmodels.tsa.arima.model import ARIMA
+
+model = ARIMA(series, order=(1, 1, 1))  # (AR, I, MA)
+model_fit = model.fit()
+predictions = model_fit.predict(start=len(series), end=len(series)+10)
+```
+
+#### SARIMA (Seasonal ARIMA)
+```python
+from statsmodels.tsa.statespace.sarimax import SARIMAX
+
+model = SARIMAX(series, order=(1, 1, 1), seasonal_order=(1, 1, 1, 12))
+model_fit = model.fit()
+predictions = model_fit.predict(start=len(series), end=len(series)+10)
+```
+
+### 2. Modelos de Alisamento Exponencial (ETS, Holt-Winters)
+
+Estes modelos podem ser implementados usando `statsmodels` ou `sktime`.
+
+#### Holt-Winters (ETS)
+```python
+from statsmodels.tsa.holtwinters import ExponentialSmoothing
+
+model = ExponentialSmoothing(series, trend="add", seasonal="add", seasonal_periods=12)
+model_fit = model.fit()
+predictions = model_fit.predict(start=len(series), end=len(series)+10)
+```
+
+### 3. Modelos de Machine Learning e Deep Learning
+
+#### Prophet (desenvolvido pelo Facebook)
+Prophet requer que os dados estejam em um DataFrame com duas colunas: `ds` para datas e `y` para valores.
+
+```python
+from fbprophet import Prophet
+import pandas as pd
+
+# Preparando os dados
+df = pd.DataFrame({'ds': dates, 'y': series})
+
+model = Prophet()
+model.fit(df)
+future = model.make_future_dataframe(periods=10)  # Número de períodos para previsão
+forecast = model.predict(future)
+```
+
+#### LSTM (Long Short-Term Memory)
+
+As LSTM exigem uma pré-processamento dos dados para sequências. Usamos `TensorFlow` e `Keras` para construir o modelo.
+
+```python
+import numpy as np
+from tensorflow.keras.models import Sequential
+from tensorflow.keras.layers import LSTM, Dense
+from sklearn.preprocessing import MinMaxScaler
+
+# Normalizando os dados
+scaler = MinMaxScaler()
+series_scaled = scaler.fit_transform(series.values.reshape(-1, 1))
+
+# Criando sequências para LSTM
+X, y = [], []
+for i in range(10, len(series_scaled)):
+    X.append(series_scaled[i-10:i, 0])
+    y.append(series_scaled[i, 0])
+X, y = np.array(X), np.array(y)
+X = X.reshape((X.shape[0], X.shape[1], 1))
+
+# Construindo o modelo LSTM
+model = Sequential()
+model.add(LSTM(50, activation='relu', input_shape=(X.shape[1], 1)))
+model.add(Dense(1))
+model.compile(optimizer='adam', loss='mse')
+model.fit(X, y, epochs=200, verbose=0)
+
+# Fazendo previsões
+predictions = model.predict(X[-10:])  # Últimos 10 valores
+```
+
+#### XGBoost
+
+Para XGBoost, precisamos transformar a série temporal em um problema de aprendizado supervisionado, criando `features` com valores defasados.
+
+```python
+import xgboost as xgb
+import numpy as np
+
+# Criando variáveis defasadas
+def create_features(series, lag=10):
+    X, y = [], []
+    for i in range(lag, len(series)):
+        X.append(series[i-lag:i])
+        y.append(series[i])
+    return np.array(X), np.array(y)
+
+X, y = create_features(series.values, lag=10)
+
+# Treinando o modelo
+model = xgb.XGBRegressor(objective='reg:squarederror', n_estimators=100)
+model.fit(X, y)
+
+# Fazendo previsões
+predictions = model.predict(X[-10:])
+```
+
+Esses são os códigos básicos para implementar cada um dos principais modelos de séries temporais em Python. Cada um pode ser ajustado e expandido com parâmetros adicionais para otimizar a previsão dependendo do comportamento dos dados.
