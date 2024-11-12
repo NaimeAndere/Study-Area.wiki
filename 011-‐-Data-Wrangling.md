@@ -43,3 +43,119 @@ Em Python, o `pandas` é muito usado para Data Wrangling. Veja alguns exemplos r
 - **Conversão de tipos de dados**: `df['coluna'] = pd.to_datetime(df['coluna'])`
 
 Data Wrangling é uma etapa essencial no fluxo de trabalho da análise de dados, pois sem dados limpos e bem organizados, as conclusões e modelos podem ser imprecisos ou enganosos.
+
+O **Data Wrangling** envolve transformar e limpar dados para prepará-los para análise ou modelagem. Em Python, as bibliotecas mais utilizadas para essa tarefa são `pandas` e `numpy`, que oferecem uma ampla gama de comandos para manipulação de dados. Abaixo estão os comandos principais e suas funcionalidades:
+
+### 1. Carregar e Inspecionar Dados
+
+- **`pd.read_csv()`**: Carrega um arquivo CSV em um DataFrame.
+  ```python
+  import pandas as pd
+  df = pd.read_csv('file.csv')
+  ```
+  
+- **`df.head()`** e **`df.tail()`**: Exibe as primeiras e últimas linhas do DataFrame para uma rápida inspeção.
+  ```python
+  df.head()  # Primeiras 5 linhas
+  df.tail()  # Últimas 5 linhas
+  ```
+
+- **`df.info()`**: Mostra informações gerais sobre o DataFrame, incluindo tipos de dados e contagem de valores não nulos.
+  ```python
+  df.info()
+  ```
+
+- **`df.describe()`**: Retorna estatísticas descritivas para colunas numéricas.
+  ```python
+  df.describe()
+  ```
+
+### 2. Limpeza de Dados
+
+- **`df.dropna()`**: Remove linhas (ou colunas) com valores ausentes (NaN).
+  ```python
+  df.dropna(inplace=True)
+  ```
+
+- **`df.fillna()`**: Substitui valores ausentes por um valor específico, como a média ou a mediana.
+  ```python
+  df['coluna'] = df['coluna'].fillna(df['coluna'].mean())
+  ```
+
+- **`df.duplicated()`** e **`df.drop_duplicates()`**: Detecta e remove duplicatas no DataFrame.
+  ```python
+  df = df.drop_duplicates()
+  ```
+
+### 3. Manipulação de Colunas
+
+- **`df['nova_coluna'] = ...`**: Cria uma nova coluna com base em uma expressão ou outra coluna.
+  ```python
+  df['nova_coluna'] = df['coluna1'] + df['coluna2']
+  ```
+
+- **`df.rename()`**: Renomeia colunas do DataFrame.
+  ```python
+  df.rename(columns={'coluna_antiga': 'coluna_nova'}, inplace=True)
+  ```
+
+- **`df.drop()`**: Remove colunas ou linhas especificadas.
+  ```python
+  df = df.drop(columns=['coluna_para_remover'])
+  ```
+
+### 4. Transformação de Dados
+
+- **`df['coluna'] = df['coluna'].astype(tipo)`**: Converte o tipo de dados de uma coluna.
+  ```python
+  df['coluna'] = df['coluna'].astype(float)
+  ```
+
+- **`pd.to_datetime()`**: Converte uma coluna para o formato datetime, essencial para dados temporais.
+  ```python
+  df['data'] = pd.to_datetime(df['data'])
+  ```
+
+- **`df.apply()`**: Aplica uma função a cada valor de uma coluna ou linha.
+  ```python
+  df['coluna'] = df['coluna'].apply(lambda x: x**2)
+  ```
+
+### 5. Filtragem e Seleção de Dados
+
+- **`df[df['coluna'] > valor]`**: Filtra linhas com base em uma condição.
+  ```python
+  df_filtrado = df[df['coluna'] > 100]
+  ```
+
+- **`df.loc[]` e `df.iloc[]`**: Seleciona linhas e colunas por rótulos (loc) ou por posição (iloc).
+  ```python
+  df_subset = df.loc[:, ['coluna1', 'coluna2']]  # Com loc
+  df_subset = df.iloc[0:10, [0, 1]]  # Com iloc
+  ```
+
+### 6. Agrupamento e Agregação
+
+- **`df.groupby()`**: Agrupa os dados por uma coluna e aplica operações agregadas.
+  ```python
+  df_agrupado = df.groupby('categoria')['valor'].sum()
+  ```
+
+- **`df.pivot_table()`**: Cria uma tabela dinâmica para análise multidimensional.
+  ```python
+  df_pivot = df.pivot_table(values='valor', index='categoria', columns='ano', aggfunc='mean')
+  ```
+
+### 7. Combinação de Dados
+
+- **`pd.concat()`**: Concatena múltiplos DataFrames, útil para empilhar dados.
+  ```python
+  df_total = pd.concat([df1, df2], axis=0)
+  ```
+
+- **`pd.merge()`**: Mescla (join) DataFrames com base em uma ou mais colunas chave.
+  ```python
+  df_merged = pd.merge(df1, df2, on='chave', how='inner')
+  ```
+
+Esses comandos permitem realizar a maioria das operações essenciais para limpeza, transformação e estruturação de dados em Python, facilitando o processo de Data Wrangling.
