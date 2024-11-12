@@ -1,14 +1,17 @@
-### Welcome to my Public study page!
+# Bem vindo a minha área pública de estudo.
 
-Here we can find scripts, texts, tutorials and how to, of my study. 
-This place was created for me, but I can share with you. 
+Aqui irá encontrar textos, scripts, tutoriais e "how to", do meu estudo compartilhado.
+Esse local foi criado para meu bloco de estudo e estou compartilhando, pois informação deve ser sempre gratuíta. 
 
-For contact:
+### Informações de contato:
 
-**Number and Whatsapp:** [+55 12 98801-9622](https://wa.me/5512988019622?text=Ol%C3%A1%2C%20encontrei%20seu%20n%C3%BAmero%20no%20Github)
+# Número e Whatsapp
+- [+55 12 98801-9622](https://wa.me/5512988019622?text=Ol%C3%A1%2C%20encontrei%20seu%20n%C3%BAmero%20no%20Github)
 
-**Email:** [naime.andere@gmail.com](mailto:naime.andere@gmail.com)
+# Email
+- [naime.andere@gmail.com](mailto:naime.andere@gmail.com)
 
-**LinkedIn:** [Naime Andere](https://www.linkedin.com/in/naimeandere/)
+# LinkedIn
+- [Naime Andere](https://www.linkedin.com/in/naimeandere/)
 
 Enjoy. 
